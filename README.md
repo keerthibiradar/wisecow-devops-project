@@ -1,4 +1,4 @@
-# AccuKnox DevOps Trainee Project - Keerthi Biradar
+# Wisecow DevOps Project - Keerthi Biradar
 
 Wisecow containerised, Kubernetes manifests, TLS ingress, GitHub Actions. Scripts: system health, log analyser.
 
